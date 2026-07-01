@@ -1,0 +1,16 @@
+# Credentials & tokens — never commit
+secrets/
+tokens/
+*.client_secret.json
+config.toml
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+build/

@@ -1,0 +1,24 @@
+# Example mail-mcp config. Copy to $MAIL_MCP_HOME/config.toml (default
+# ~/.config/mail-mcp/config.toml) and fill in. Never commit the real config.
+#
+# capabilities default to ["read", "draft"]. To enable sending later, add "send"
+# (Gmail needs no scope change; Graph requires re-auth after adding Mail.Send).
+
+[accounts.gmail-personal]
+provider = "gmail"
+email = "you@gmail.com"
+capabilities = ["read", "draft"]
+client_secret = "secrets/gmail_client_secret.json"
+
+[accounts.gmail-uni]
+provider = "gmail"
+email = "you@g.ecc.u-tokyo.ac.jp"
+capabilities = ["read", "draft"]
+client_secret = "secrets/gmail_client_secret.json"
+
+[accounts.outlook]
+provider = "graph"
+email = "you@outlook.com"
+capabilities = ["read", "draft"]
+client_id = "00000000-0000-0000-0000-000000000000"
+authority = "https://login.microsoftonline.com/consumers"
